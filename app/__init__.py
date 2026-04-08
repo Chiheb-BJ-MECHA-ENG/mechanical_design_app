@@ -1,0 +1,3 @@
+"""
+MechaWorks Platform — app package.
+"""

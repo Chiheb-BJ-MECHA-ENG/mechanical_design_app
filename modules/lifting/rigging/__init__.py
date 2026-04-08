@@ -1,0 +1,3 @@
+"""
+Rigging arrangement modules.
+"""

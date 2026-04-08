@@ -1,0 +1,14 @@
+{
+  "description": "Cylindrical shell hand calculation reference",
+  "module": "pressure.vessels.cylindrical_shell",
+  "inputs": {
+    "P_MPa": 1.5,
+    "D_mm": 1200,
+    "S_MPa": 138,
+    "E": 1.0,
+    "Y": 0.4
+  },
+  "expected": {
+    "t_req_mm": 6.61
+  }
+}

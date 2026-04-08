@@ -1,0 +1,3 @@
+"""
+Fatigue analysis modules.
+"""

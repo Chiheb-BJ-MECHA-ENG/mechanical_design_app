@@ -1,0 +1,3 @@
+"""
+Endurance limit criterion modules.
+"""

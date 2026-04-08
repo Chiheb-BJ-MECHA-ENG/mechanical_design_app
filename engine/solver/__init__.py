@@ -1,0 +1,3 @@
+"""
+Numerical solver sub-package.
+"""

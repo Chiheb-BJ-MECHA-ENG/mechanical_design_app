@@ -1,0 +1,3 @@
+"""
+Structural unit tests.
+"""

@@ -1,0 +1,3 @@
+"""
+Rotating machinery modules.
+"""

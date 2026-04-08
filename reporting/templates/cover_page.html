@@ -1,0 +1,13 @@
+{% extends "base_template.html" %}
+{% block content %}
+<h1>{{ app_name }}</h1>
+<h2>Calculation Report</h2>
+<table>
+  <tr><th>Project</th><td>{{ project_name }}</td></tr>
+  <tr><th>Module</th><td>{{ module_name }}</td></tr>
+  <tr><th>Standard</th><td>{{ standard }}</td></tr>
+  <tr><th>Unit System</th><td>{{ unit_system }}</td></tr>
+  <tr><th>Date</th><td>{{ date }}</td></tr>
+  <tr><th>Author</th><td>{{ author }}</td></tr>
+</table>
+{% endblock %}

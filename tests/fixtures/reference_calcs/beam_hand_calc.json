@@ -1,0 +1,13 @@
+{
+  "description": "Simply supported beam hand calculation reference",
+  "module": "structural.beams.simply_supported_beam",
+  "inputs": {
+    "span_mm": 5000,
+    "udl_N_per_mm": 10.0,
+    "section": "IPE300"
+  },
+  "expected": {
+    "M_max_Nmm": 31250000,
+    "delta_max_mm": null
+  }
+}

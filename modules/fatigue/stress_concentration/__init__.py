@@ -1,0 +1,3 @@
+"""
+Stress concentration factor modules.
+"""

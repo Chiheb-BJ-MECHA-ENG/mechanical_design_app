@@ -1,0 +1,3 @@
+"""
+Bearing calculation modules.
+"""

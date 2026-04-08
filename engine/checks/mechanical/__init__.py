@@ -1,0 +1,3 @@
+"""
+Mechanical component code checks.
+"""
